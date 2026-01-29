@@ -1,0 +1,644 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2487.4">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!DOCTYPE html&gt;</p>
+<p class="p1">&lt;html lang="vi"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;title&gt;Phiếu Học Tập: Giải Mã Những Bí Mật&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&amp;family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>:root {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--primary-dark: #1a1a2e;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--secondary-dark: #16213e;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--accent-color: #e94560; /* Màu đỏ điểm nhấn */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--paper-color: #f4f4f2;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--text-color: #333;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--highlight: #ffd700; /* Màu vàng của kính lúp/sự thật */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--success-color: #2ecc71;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>--error-color: #e74c3c;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Roboto', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-image: radial-gradient(circle at 20% 20%, #252540 0%, var(--primary-dark) 80%);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--text-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-bottom: 100px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- HEADER --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>header {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--secondary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--paper-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 30px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 4px solid var(--accent-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>header h1 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier Prime', monospace; /* Phông chữ kiểu máy đánh chữ */</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>letter-spacing: 2px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>header p {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 10px 0 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--highlight);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-style: italic;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- CONTAINER --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>max-width: 850px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 30px auto;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 0 15px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- INFO SECTION (HỒ SƠ) --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.case-file {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: var(--paper-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 5px 5px 0px rgba(0,0,0,0.5);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #ccc;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: relative;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.case-file::before {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>content: "TOP SECRET";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: absolute;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>right: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: rgba(233, 69, 96, 0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier Prime', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 3rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: rotate(-15deg);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.input-group {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.input-group label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier Prime', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.input-group input {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px solid #333;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier Prime', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- SECTION HEADERS --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.section-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--paper-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 5px solid var(--highlight);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-left: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 40px 0 20px 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier Prime', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-shadow: 2px 2px 4px rgba(0,0,0,0.5);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- CARD STYLES --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #fff;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 25px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 6px rgba(0,0,0,0.3);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-left: 4px solid var(--accent-color);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.card h3 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier Prime', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 1px dashed #999;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- DRAG &amp; DROP (PART 1: HIỆN TƯỢNG) --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.drag-area {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-wrap: wrap;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #e0e0e0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: center;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.draggable {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--highlight);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: grab;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 3px 5px rgba(0,0,0,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: transform 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.draggable:active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: grabbing;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: scale(0.95);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.drop-zone-container {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: grid;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));</p>
+<p class="p1"><span class="Apple-converted-space">            </span>gap: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.drop-zone {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f8f9fa;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 2px dashed #999;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>min-height: 100px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex-direction: column;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: flex-start;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.drop-zone h4 {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin: 0 0 10px 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--secondary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><span class="Apple-converted-space">        </span></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.drop-zone .icon {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 2rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- MATCHING (PART 2: TÁC GIẢ - TÁC PHẨM) --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.matching-item {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: flex;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>justify-content: space-between;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>align-items: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: #f9f9f9;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #ddd;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.book-title {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--accent-color);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex: 1;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.author-select {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>flex: 1;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 1px solid #333;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Roboto', sans-serif;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- MULTIPLE CHOICE (PART 3) --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mc-question {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding-bottom: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: 1px dashed #ddd;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.mc-question:last-child {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-bottom: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.q-text {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.options label {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: block;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 8px 12px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #f4f4f4;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: background 0.2s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.options label:hover {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background-color: #e2e2e2;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.options input {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-right: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- FOOTER &amp; BUTTONS --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.action-bar {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>bottom: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>left: 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>width: 100%;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: var(--secondary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 15px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 -4px 10px rgba(0,0,0,0.2);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>z-index: 100;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: var(--highlight);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 12px 30px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier Prime', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 4px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: 0 4px 0 #c6a700;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transition: transform 0.1s;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.btn:active {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>transform: translateY(4px);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>box-shadow: none;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>/* --- FEEDBACK --- */</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.feedback {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 5px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-weight: bold;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.correct { color: var(--success-color); }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.incorrect { color: var(--error-color); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>.correct-border { border-color: var(--success-color) !important; background-color: #e8f5e9 !important; }</p>
+<p class="p1"><span class="Apple-converted-space">        </span>.incorrect-border { border-color: var(--error-color) !important; background-color: #ffebee !important; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>#score-board {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>display: none;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>background: var(--highlight);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>padding: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border-radius: 8px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-bottom: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-family: 'Courier Prime', monospace;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>border: 4px solid var(--primary-dark);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>#save-status {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>margin-top: 10px;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>font-size: 0.9rem;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;header&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;h1&gt;HỒ SƠ MẬT: BÀI 6.1&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;p&gt;Chủ đề: Giải Mã Những Bí Mật&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/header&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- HỒ SƠ HỌC SINH --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="case-file"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;THÔNG TIN ĐIỀU TRA VIÊN&lt;/h3&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="input-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label&gt;HỌ VÀ TÊN:&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="text" id="student-name" placeholder="Nhập tên thám tử..."&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="input-group"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;label&gt;ĐƠN VỊ (LỚP):&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;input type="text" id="student-class" placeholder="Nhập lớp..."&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="score-board"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h2&gt;KẾT QUẢ ĐIỀU TRA&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p id="final-score" style="font-size: 2rem; font-weight: bold;"&gt;0/10&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p id="final-comment"&gt;Chưa hoàn thành nhiệm vụ&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- PHẦN 1: KHỞI ĐỘNG --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-title"&gt;PHẦN 1: AI LÀ NHÀ THÔNG THÁI?&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card" id="part-1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Nhiệm vụ: Ghép tên hiện tượng thiên nhiên vào đúng mô tả&lt;/h3&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="drag-area" id="source-container" ondrop="drop(event)" ondragover="allowDrop(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="draggable" draggable="true" ondragstart="drag(event)" id="d-sieutrang" data-match="sieutrang"&gt;Siêu Trăng&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="draggable" draggable="true" ondragstart="drag(event)" id="d-voirong" data-match="voirong"&gt;Vòi Rồng&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="draggable" draggable="true" ondragstart="drag(event)" id="d-cucquang" data-match="cucquang"&gt;Cực Quang&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="draggable" draggable="true" ondragstart="drag(event)" id="d-set" data-match="set"&gt;Sét&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="drop-zone-container"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="drop-zone" id="z-sieutrang" data-accept="sieutrang" ondrop="drop(event)" ondragover="allowDrop(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="icon"&gt;🌕&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4&gt;Mặt trăng tròn, to bất thường và rất sáng&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="drop-zone" id="z-voirong" data-accept="voirong" ondrop="drop(event)" ondragover="allowDrop(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="icon"&gt;🌪️&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4&gt;Cột khí xoáy dữ dội hút từ mây xuống đất&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="drop-zone" id="z-cucquang" data-accept="cucquang" ondrop="drop(event)" ondragover="allowDrop(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="icon"&gt;🌌&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4&gt;Dải ánh sáng nhiều màu rực rỡ trên bầu trời đêm&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="drop-zone" id="z-set" data-accept="set" ondrop="drop(event)" ondragover="allowDrop(event)"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;span class="icon"&gt;⚡&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;h4&gt;Tia lửa điện phóng ra trong cơn dông&lt;/h4&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;p class="feedback" id="fb-part1"&gt;Đáp án đúng: Siêu trăng (🌕), Vòi rồng (🌪️), Cực quang (🌌), Sét (⚡)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- PHẦN 2: TÁC GIẢ - TÁC PHẨM --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-title"&gt;PHẦN 2: HỒ SƠ VĂN HỌC&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card" id="part-2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Nhiệm vụ: Xác định tác giả của các văn bản&lt;/h3&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="matching-item" id="row-vb1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="book-title"&gt;📁 VB1: Ba chàng sinh viên&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;select class="author-select" data-correct="arthur"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="0"&gt;-- Chọn tác giả --&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="agatha"&gt;A-ga-thơ Crít-xti&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="arthur"&gt;A-thơ Cô-nan Đoi-lơ&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="ngochai"&gt;Nguyễn Thị Ngọc Hải&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="matching-item" id="row-vb2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="book-title"&gt;📁 VB2: Bài hát đồng sáu xu&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;select class="author-select" data-correct="agatha"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="0"&gt;-- Chọn tác giả --&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="agatha"&gt;A-ga-thơ Crít-xti&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="arthur"&gt;A-thơ Cô-nan Đoi-lơ&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="ngochai"&gt;Nguyễn Thị Ngọc Hải&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="matching-item" id="row-vb3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="book-title"&gt;📁 VB Kết nối: Phạm Xuân Ẩn – tên người như cuộc đời&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;select class="author-select" data-correct="ngochai"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="0"&gt;-- Chọn tác giả --&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="agatha"&gt;A-ga-thơ Crít-xti&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="arthur"&gt;A-thơ Cô-nan Đoi-lơ&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;option value="ngochai"&gt;Nguyễn Thị Ngọc Hải&lt;/option&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/select&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- PHẦN 3: TRẮC NGHIỆM --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="section-title"&gt;PHẦN 3: SUY LUẬN LOGIC&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div class="card" id="part-3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;h3&gt;Nhiệm vụ: Chọn câu trả lời chính xác nhất&lt;/h3&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mc-question" id="q1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="q-text"&gt;Câu 1: Hai văn bản đọc chính ("Ba chàng sinh viên" và "Bài hát đồng sáu xu") thuộc thể loại nào?&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="options"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc1" value="A"&gt; A. Truyện khoa học viễn tưởng&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc1" value="B"&gt; B. Truyện trinh thám&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc1" value="C"&gt; C. Truyện cổ tích&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc1" value="D"&gt; D. Kí sự&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="feedback"&gt;Đáp án: B. Truyện trinh thám&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;div class="mc-question" id="q2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="q-text"&gt;Câu 2: Mục đích của việc khám phá, giải mã những bí mật của thế giới tự nhiên và xã hội là gì?&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="options"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc2" value="A"&gt; A. Chỉ để thoả mãn trí tò mò.&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc2" value="B"&gt; B. Để giải trí sau giờ làm việc.&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc2" value="C"&gt; C. Thoả mãn tò mò và giúp giải quyết các vấn đề hệ trọng của cuộc sống.&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc2" value="D"&gt; D. Để trở nên nổi tiếng.&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="feedback"&gt;Đáp án: C. Thoả mãn tò mò và giúp giải quyết...&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">             </span>&lt;div class="mc-question" id="q3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;span class="q-text"&gt;Câu 3: Văn bản "Phạm Xuân Ẩn – tên người như cuộc đời" thuộc thể loại nào?&lt;/span&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="options"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc3" value="A"&gt; A. Thể loại Kí&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc3" value="B"&gt; B. Truyện ngắn&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc3" value="C"&gt; C. Thơ&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>&lt;label&gt;&lt;input type="radio" name="mc3" value="D"&gt; D. Tiểu thuyết trinh thám&lt;/label&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">                </span>&lt;div class="feedback"&gt;Đáp án: A. Thể loại Kí&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="action-bar"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;button class="btn" onclick="submitInvestigation()"&gt;HOÀN TẤT ĐIỀU TRA&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;div id="save-status"&gt;&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- CẤU HÌNH GOOGLE SHEET (NẾU CÓ) ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// Bạn có thể dùng lại link cũ hoặc tạo link mới</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const SCRIPT_URL = "";<span class="Apple-converted-space"> </span></p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- DRAG &amp; DROP LOGIC ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function allowDrop(ev) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ev.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function drag(ev) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ev.dataTransfer.setData("text", ev.target.id);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function drop(ev) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>ev.preventDefault();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>var data = ev.dataTransfer.getData("text");</p>
+<p class="p1"><span class="Apple-converted-space">            </span>var draggedElement = document.getElementById(data);</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Tìm drop zone gần nhất</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let target = ev.target;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>while (!target.classList.contains('drop-zone') &amp;&amp; !target.classList.contains('drag-area') &amp;&amp; target.tagName !== 'BODY') {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>target = target.parentElement;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (target &amp;&amp; (target.classList.contains('drop-zone') || target.classList.contains('drag-area'))) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Nếu vùng thả đã có item (và không phải là vùng nguồn), trả item cũ về vùng nguồn trước</p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (target.classList.contains('drop-zone') &amp;&amp; target.getElementsByClassName('draggable').length &gt; 0) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>return; // Mỗi ô chỉ chứa 1 item</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">                </span>target.appendChild(draggedElement);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>// --- GRADING LOGIC ---</p>
+<p class="p1"><span class="Apple-converted-space">        </span>function submitInvestigation() {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Validate User Info</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const name = document.getElementById('student-name').value.trim();</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const className = document.getElementById('student-class').value.trim();</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!name || !className) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>alert("CẢNH BÁO: Vui lòng nhập thông tin Điều tra viên trước khi gửi báo cáo!");</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('student-name').focus();</p>
+<p class="p1"><span class="Apple-converted-space">                </span>return;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>let score = 0;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const maxScore = 10;</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let correctCount = 0;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 1. PART 1: DRAG &amp; DROP (4 điểm - 1 điểm/câu)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const zones = ['sieutrang', 'voirong', 'cucquang', 'set'];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>let part1Correct = true;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>zones.forEach(id =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const zone = document.getElementById('z-' + id);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const item = zone.querySelector('.draggable');</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>// Reset style</p>
+<p class="p1"><span class="Apple-converted-space">                </span>zone.classList.remove('correct-border', 'incorrect-border');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (item &amp;&amp; item.getAttribute('data-match') === id) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>score += 1;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>correctCount++;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>zone.classList.add('correct-border');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>part1Correct = false;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>zone.classList.add('incorrect-border');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (!part1Correct) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('fb-part1').style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">                </span>document.getElementById('fb-part1').classList.add('incorrect');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                 </span>document.getElementById('fb-part1').style.display = 'none';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 2. PART 2: MATCHING (3 điểm - 1 điểm/câu)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const rows = ['vb1', 'vb2', 'vb3'];</p>
+<p class="p1"><span class="Apple-converted-space">            </span>rows.forEach(id =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const row = document.getElementById('row-' + id);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const select = row.querySelector('select');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const correctVal = select.getAttribute('data-correct');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>row.classList.remove('correct-border', 'incorrect-border');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (select.value === correctVal) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>score += 1;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>correctCount++;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>row.classList.add('correct-border');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>row.classList.add('incorrect-border');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// 3. PART 3: MULTIPLE CHOICE (3 điểm - 1 điểm/câu)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const answers = { q1: 'B', q2: 'C', q3: 'A' };</p>
+<p class="p1"><span class="Apple-converted-space">            </span>for (let qId in answers) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const qBlock = document.getElementById(qId);</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const selected = qBlock.querySelector('input:checked');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>const feedback = qBlock.querySelector('.feedback');</p>
+<p class="p2"><span class="Apple-converted-space">                </span></p>
+<p class="p1"><span class="Apple-converted-space">                </span>qBlock.classList.remove('correct-border', 'incorrect-border');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>feedback.style.display = 'none';</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">                </span>if (selected &amp;&amp; selected.value === answers[qId]) {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>score += 1;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>correctCount++;</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>qBlock.classList.add('correct-border');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>feedback.classList.add('correct');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>qBlock.classList.add('incorrect-border');</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>feedback.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">                    </span>feedback.classList.add('incorrect');</p>
+<p class="p1"><span class="Apple-converted-space">                </span>}</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// --- SHOW RESULTS ---</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const scoreBoard = document.getElementById('score-board');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const finalScore = document.getElementById('final-score');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const comment = document.getElementById('final-comment');</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>scoreBoard.style.display = 'block';</p>
+<p class="p1"><span class="Apple-converted-space">            </span>finalScore.innerText = `${score}/${maxScore}`;</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>if (score === 10) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>comment.innerText = "XUẤT SẮC! BẠN LÀ MỘT THÁM TỬ TÀI BA.";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else if (score &gt;= 7) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>comment.innerText = "LÀM TỐT LẮM! VỤ ÁN ĐÃ ĐƯỢC GIẢI QUYẾT PHẦN LỚN.";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>comment.innerText = "CẦN RÈN LUYỆN THÊM KHẢ NĂNG SUY LUẬN.";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>window.scrollTo({ top: 0, behavior: 'smooth' });</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">            </span>// Send to Google Sheet (Placeholder)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>if(SCRIPT_URL) {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>saveToGoogleSheet(name, className, score);</p>
+<p class="p1"><span class="Apple-converted-space">            </span>}</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">        </span>function saveToGoogleSheet(name, className, score) {</p>
+<p class="p1"><span class="Apple-converted-space">            </span>const statusDiv = document.getElementById('save-status');</p>
+<p class="p1"><span class="Apple-converted-space">            </span>statusDiv.innerText = "Đang gửi báo cáo về trụ sở...";</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>const data = { ten: name, lop: className, diem: score };</p>
+<p class="p2"><span class="Apple-converted-space">            </span></p>
+<p class="p1"><span class="Apple-converted-space">            </span>fetch(SCRIPT_URL, {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>method: 'POST',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>mode: 'no-cors',</p>
+<p class="p1"><span class="Apple-converted-space">                </span>headers: { 'Content-Type': 'application/json' },</p>
+<p class="p1"><span class="Apple-converted-space">                </span>body: JSON.stringify(data)</p>
+<p class="p1"><span class="Apple-converted-space">            </span>})</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.then(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusDiv.innerText = "✅ Báo cáo đã được lưu vào hồ sơ mật!";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>})</p>
+<p class="p1"><span class="Apple-converted-space">            </span>.catch(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">                </span>statusDiv.innerText = "⚠️ Lỗi đường truyền mật mã!";</p>
+<p class="p1"><span class="Apple-converted-space">            </span>});</p>
+<p class="p1"><span class="Apple-converted-space">        </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
